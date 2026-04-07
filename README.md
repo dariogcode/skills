@@ -31,6 +31,27 @@ claude skills install dariogcode/skills/opencode-config
 
 Or copy `opencode-config/SKILL.md` into your project's `.claude/skills/` directory.
 
+### opencode-permissions
+
+Comprehensive guide for configuring [OpenCode](https://opencode.ai) permission controls, focusing exclusively on security and access management.
+
+**Use when:** Configuring tool permissions, setting up approval flows (`ask`), managing access to sensitive operations, defining restricted tool usage for custom agents, or balancing security with productivity.
+
+**Covers:**
+- Permission strategies: `allow`, `deny`, and `ask` with approval flow
+- Complete permission reference by tool type (general, git, OpenCode-specific)
+- Configuration examples and best practices for different environments
+- Agent-level permission overrides and custom agent restrictions
+- Tuning experience, threat modeling, and permission priority
+- Security-productivity balance and common use case scenarios
+
+**Install:**
+```bash
+claude skills install dariogcode/skills/opencode-permissions
+```
+
+Or copy `opencode-permissions/SKILL.md` into your project's `.claude/skills/` directory.
+
 ## License
 
 Apache License 2.0
